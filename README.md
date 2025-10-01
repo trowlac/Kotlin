@@ -1,4 +1,4 @@
-# ktor-ss
+# ktor-ss  это 1 кт 
 
 This project was created using the [Ktor Project Generator](https://start.ktor.io).
 
